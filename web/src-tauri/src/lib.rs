@@ -6,7 +6,6 @@ mod local_engine;
 mod mcp;
 mod okf;
 mod terminal;
-mod web_source;
 
 use local_engine::{
     AgentChange, BrokenLink, Checkpoint, CommentMember, FileDiff, IngestFileOutcome, LocalEngine,

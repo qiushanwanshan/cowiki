@@ -10,6 +10,7 @@ use std::path::{Component, Path, PathBuf};
 
 pub const OKF_VERSION: &str = "0.1";
 pub const RAW_SOURCES_DIR: &str = ".cowiki/sources";
+pub const RAW_ASSETS_DIR: &str = ".cowiki/assets";
 const GENERATED_START: &str = "<!-- cowiki:generated-index:start -->";
 const GENERATED_END: &str = "<!-- cowiki:generated-index:end -->";
 const LEGACY_ROOT_METADATA_HEADING: &str = "## Legacy root index metadata";

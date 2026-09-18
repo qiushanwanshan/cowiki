@@ -176,6 +176,10 @@ export interface SourceItem {
   filename: string;
   /** Human-readable OKF title. filename remains the stable storage identity. */
   title?: string;
+  /** Import quality class. Fail never produces a Source. */
+  quality?: 'ready' | 'thin';
+  warnings?: string[];
+  resource?: string | null;
 }
 
 export interface SourceContent {
